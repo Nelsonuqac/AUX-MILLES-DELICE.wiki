@@ -60,7 +60,6 @@ Ce Wiki est organisé en plusieurs sections pour faciliter le suivi du projet :
 Le site comprend **5 pages principales** :
 
 | Page | Description | Statut |
-|------|-------------|--------|
 | 🏠 **Accueil** | Hero section, présentation du restaurant | ✅ Terminé |
 | 📖 **Menu** | Carte complète avec entrées, plats, desserts | ✅ Terminé |
 | 📅 **Réservation** | Formulaire de réservation de table | ✅ Terminé |
@@ -109,14 +108,13 @@ Documentation     ████████████████████ 1
 
 - **Dépôt GitHub** : [Lien vers votre dépôt]
 - **Branche Beta** : `beta`
-- **GitHub Project** : [Lien vers votre Project Board]
+- **GitHub Project** : [Lien vers Project Board]
 - **README** : [README.md](../README.md)
 ---
 
 ## 📅 Jalons du projet
 
 | Date | Étape | Statut |
-|------|-------|--------|
 | [09/10/2025] | Présentation du concept | ✅ Complété |
 | [30/10/2025] | Développement initial | ✅ Complété |
 | [27/11/2025] | **Démonstration Beta** | 🚧 En cours |
