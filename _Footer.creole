@@ -1,0 +1,158 @@
+
+
+                                             ** Bienvenue sur le Wiki du projet **Aux mille délices** ! 🍽️**
+
+---
+
+## 📖 À propos du projet
+
+**Aux mille délices** est un site web vitrine pour un restaurant de cuisine africaine authentique situé à Paris. Ce projet met en valeur la richesse culinaire du continent africain à travers une interface moderne, élégante et entièrement responsive.
+
+---
+
+## 🎯 Objectifs du projet
+
+- Créer un site web professionnel et attrayant pour un restaurant
+- Présenter le menu, l'histoire et les valeurs du restaurant
+- Permettre aux clients de réserver une table en ligne
+- Faciliter le contact avec l'établissement
+- Présenter les opportunités de carrière disponibles
+
+---
+## 👥 Équipe
+
+| Membre | Rôle | 
+| NJIKAM YOGWA NELSON | Développeur |
+| LAURENT NGWE | Développeur | 
+| EDDY BRIAN NZOKOU | Développeur | 
+| ADEGOKE RAJI BILHAL | Développeur | 
+| DIABATE VAMOUSSA |Développeur  | 
+---
+## 🛠️ Technologies utilisées
+
+- **HTML5** - Structure sémantique et accessible
+- **CSS3** - Styles modernes avec Flexbox et Grid
+- **JavaScript (Vanilla)** - Interactivité et navigation dynamique (SPA)
+- **Git & GitHub** - Gestion de version et collaboration
+
+---
+
+## 📂 Structure du Wiki
+
+Ce Wiki est organisé en plusieurs sections pour faciliter le suivi du projet :
+
+### 📄 Pages disponibles
+
+1. **[Rapport d'avancement](Rapport-d'avancement)** 
+   - État actuel du projet
+   - Fonctionnalités implémentées
+   - Tâches en cours
+   - Tâches restantes
+
+2. **[Modifications](Modifications)**
+   - Changements par rapport au concept initial
+   - Évolutions majeures et mineures
+   - Justifications des choix
+---
+
+## 🌐 Pages du site
+
+Le site comprend **5 pages principales** :
+
+| Page | Description | Statut |
+|------|-------------|--------|
+| 🏠 **Accueil** | Hero section, présentation du restaurant | ✅ Terminé |
+| 📖 **Menu** | Carte complète avec entrées, plats, desserts | ✅ Terminé |
+| 📅 **Réservation** | Formulaire de réservation de table | ✅ Terminé |
+| 📧 **Contact** | Coordonnées et formulaire de contact | ✅ Terminé |
+| 💼 **Carrière** | Offres d'emploi et candidatures | ✅ Terminé |
+---
+
+## ✨ Fonctionnalités principales
+
+### Navigation
+- ✅ Single Page Application (SPA) - navigation fluide sans rechargement
+- ✅ Menu sticky qui reste accessible en scrollant
+- ✅ Menu hamburger responsive pour mobile
+- ✅ Navigation au clavier accessible
+
+### Design
+- ✅ Design entièrement responsive (mobile, tablette, desktop)
+- ✅ Palette de couleurs cohérente et chaleureuse
+- ✅ Images haute qualité optimisées
+- ✅ Animations au scroll avec Intersection Observer
+
+### Formulaires
+- ✅ Formulaire de réservation avec validation
+- ✅ Formulaire de contact fonctionnel
+- ✅ Modal popup pour les candidatures
+- ✅ Messages de confirmation utilisateur
+
+### Page Menu
+- ✅ 12 plats présentés avec photos et prix
+- ✅ Badges végétariens
+- ✅ Menu découverte 5 services
+- ✅ Organisation par catégories (entrées, plats, desserts)
+---
+
+## 📊 Avancement global
+
+**Version actuelle** : Beta (prête pour démonstration)
+
+Conception        ████████████████████ 100%
+Développement     ████████████████░░░░  85%
+Tests             ████████████████░░░░  85%
+Documentation     ████████████████████ 100%
+---
+
+## 🔗 Liens utiles
+
+- **Dépôt GitHub** : [Lien vers votre dépôt]
+- **Branche Beta** : `beta`
+- **GitHub Project** : [Lien vers votre Project Board]
+- **README** : [README.md](../README.md)
+---
+
+## 📅 Jalons du projet
+
+| Date | Étape | Statut |
+|------|-------|--------|
+| [09/10/2025] | Présentation du concept | ✅ Complété |
+| [30/10/2025] | Développement initial | ✅ Complété |
+| [27/11/2025] | **Démonstration Beta** | 🚧 En cours |
+| [11/12/2025] | Version finale | 📅 Planifié |
+---
+
+## 📝 Notes importantes
+
+### Pour tester le site localement :
+1. Clonez le dépôt
+2. Ouvrez `index.html` dans votre navigateur
+3. Aucune installation supplémentaire requise !
+
+### Pour la démonstration Beta :
+- La branche `beta` contient la version stable pour la démo
+- Tous les formulaires fonctionnent avec des alertes de confirmation
+- Le site est entièrement responsive et testé
+---
+
+## 🎓 Contexte académique
+
+**Cours** : [Conception et Programmation des sites Web]  
+**Professeur** : [DAMIEN BRUN]  
+**Session** : Automne 2025  
+**Établissement** : [UQAC]
+---
+
+## 📧 Contact
+
+Pour toute question concernant ce projet :
+- **Email** : [mon.email@example.com]
+- **GitHub** : -----
+
+## 🔄 Dernière mise à jour
+
+Cette page a été mise à jour le : **[22/11/2025]**
+---
+
+*Merci de consulter notre Wiki ! N'hésitez pas à explorer les différentes sections pour en savoir plus sur notre projet.*
